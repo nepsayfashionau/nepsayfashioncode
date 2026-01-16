@@ -1,0 +1,21 @@
+users[
+    uid1[
+        profiledetails[
+            info{...}
+        ],
+        addresses[
+            work{...},
+            home{...}
+        ]
+    ],
+    uid2[
+        profiledetails[
+            info{...}
+        ],
+        addresses[
+            work{...},
+            home{...}
+        ]
+    ],
+    ...
+]
